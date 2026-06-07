@@ -1,0 +1,95 @@
+/*
+Theme Name:  Silva & Advogados - Child Theme
+Theme URI:   https://elizeubarbosaabreu.github.io/site-juridico/
+Description: Child theme for Astra - Escritório de Advocacia (Mobilidade Global)
+Author:      Seu Nome
+Author URI:  https://github.com/elizeubarbosaabreu
+Template:    astra
+Version:     1.0.0
+Text Domain: silva-adv-child
+*/
+
+:root {
+  --cor-primaria: #1a3a5c;
+  --cor-secundaria: #c8a97e;
+  --cor-cta: #25d366;
+  --cor-fundo: #f4f7fa;
+}
+
+/* Hero personalizado */
+.page-template-template-hero .ast-container {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+/* Botão WhatsApp flutuante */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 99;
+  background: var(--cor-cta);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+  fill: #fff;
+}
+
+/* Serviços grid */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 768px) {
+  .servicos-grid { grid-template-columns: 1fr; }
+}
+
+/* CTA Section */
+.cta-section {
+  background: var(--cor-primaria);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Blog */
+.blog-card-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 768px) {
+  .blog-card-columns { grid-template-columns: 1fr; }
+}
+
+/* Contato form */
+.contato-form input,
+.contato-form textarea,
+.contato-form select {
+  border: 2px solid #dde3ea;
+  border-radius: 4px;
+  padding: 12px 16px;
+}
+.contato-form input:focus,
+.contato-form textarea:focus {
+  border-color: var(--cor-primaria);
+}
+
+/* Footer */
+.site-footer {
+  background: #0f1f30 !important;
+  color: rgba(255,255,255,0.8) !important;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Seção Serviços - Home",
+    "type": "section",
+    "content": [
+      {
+        "id": "servicos-section",
+        "elType": "section",
+        "settings": { "background_background": "classic", "background_color": "#f4f7fa", "padding": { "unit": "px", "top": 80, "bottom": 80 } },
+        "elements": [
+          {
+            "id": "servicos-col",
+            "elType": "column",
+            "settings": { "_column_size": 100 },
+            "elements": [
+              { "id": "serv-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Áreas de Atuação", "align": "center", "text_color": "#1a3a5c" } },
+              { "id": "serv-grid", "elType": "widget", "widgetType": "icon-box", "settings": {
+                "position": "top",
+                "icon": "fa fa-passport",
+                "title_text": "Vistos & Cidadania",
+                "description_text": "Assessoria completa para obtenção de vistos de trabalho, estudo, investidor e cidadania.",
+                "icon_color": "#ffffff",
+                "icon_bg_color": "#1a3a5c",
+                "icon_size": { "unit": "px", "size": 60 }
+              } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Home - Silva & Advogados",
+    "type": "page",
+    "content": [
+      {
+        "id": "hero-section",
+        "elType": "section",
+        "settings": {
+          "background_background": "classic",
+          "background_image": { "url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=80" },
+          "background_overlay_background": "classic",
+          "background_overlay_color": "rgba(0,0,0,0.55)",
+          "min_height": { "unit": "vh", "size": 90 }
+        },
+        "elements": [
+          {
+            "id": "hero-column",
+            "elType": "column",
+            "settings": { "_column_size": 100 },
+            "elements": [
+              { "id": "hero-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Mobilidade Global & Expatriação", "align": "center", "text_color": "#ffffff", "typography_typography": "custom", "font_size": { "unit": "px", "size": 56 } } },
+              { "id": "hero-sub", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p style=\"text-align: center; color: #fff;\">Assessoria jurídica especializada para brasileiros no exterior</p>", "align": "center" } },
+              { "id": "hero-btn", "elType": "widget", "widgetType": "button", "settings": { "text": "Agende uma Consulta", "link": { "url": "#contato" }, "align": "center", "button_background_color": "#1a3a5c", "button_text_color": "#ffffff" } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

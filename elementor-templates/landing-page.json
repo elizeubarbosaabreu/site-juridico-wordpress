@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Landing Page - Consultoria",
+    "type": "page",
+    "content": [
+      {
+        "id": "lp-hero",
+        "elType": "section",
+        "settings": {
+          "background_background": "classic",
+          "background_color": "#1a3a5c",
+          "min_height": { "unit": "vh", "size": 100 },
+          "padding": { "unit": "px", "top": 80, "bottom": 40, "left": 20, "right": 20 }
+        },
+        "elements": [
+          {
+            "id": "lp-hero-col",
+            "elType": "column",
+            "settings": { "_column_size": 60, "_inline_size": 60 },
+            "elements": [
+              { "id": "lp-badge", "elType": "widget", "widgetType": "heading", "settings": { "title": "Consultoria Gratuita", "size": "small", "text_color": "#c8a97e" } },
+              { "id": "lp-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Mudar de País é um Processo Jurídico. Nós Facilitamos.", "text_color": "#ffffff", "typography_typography": "custom", "font_size": { "unit": "px", "size": 48 } } },
+              { "id": "lp-text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p style=\"color: rgba(255,255,255,0.9); font-size: 1.1rem;\">Há mais de 15 anos ajudando brasileiros a realizar o sonho de viver no exterior com segurança jurídica.</p>" } },
+              { "id": "lp-list", "elType": "widget", "widgetType": "icon-list", "settings": {
+                "icon_list": [
+                  { "text": "Atendimento 100% online em português", "icon": "fa fa-check-circle" },
+                  { "text": "Equipe com dupla titulação internacional", "icon": "fa fa-check-circle" },
+                  { "text": "95% de aprovação em processos migratórios", "icon": "fa fa-check-circle" }
+                ],
+                "icon_color": "#c8a97e",
+                "text_color": "#ffffff"
+              } },
+              { "id": "lp-btn-whatsapp", "elType": "widget", "widgetType": "button", "settings": { "text": "Falar com Especialista no WhatsApp", "link": { "url": "https://wa.me/5511999998888" }, "align": "left", "button_background_color": "#25d366", "button_text_color": "#ffffff", "button_size": "lg" } }
+            ]
+          },
+          {
+            "id": "lp-form-col",
+            "elType": "column",
+            "settings": { "_column_size": 40, "_inline_size": 40, "background_background": "classic", "background_color": "#ffffff", "padding": { "unit": "px", "top": 40, "right": 30, "bottom": 40, "left": 30 }, "border_radius": { "unit": "px", "size": 8 } },
+            "elements": [
+              { "id": "lp-form-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Receba uma Análise Gratuita", "align": "center", "text_color": "#1a3a5c", "size": "medium" } },
+              { "id": "lp-form", "elType": "widget", "widgetType": "form", "settings": {
+                "form_fields": [
+                  { "field_type": "text", "label": "Nome completo", "required": true, "placeholder": "Seu nome" },
+                  { "field_type": "email", "label": "Melhor email", "required": true, "placeholder": "seu@email.com" },
+                  { "field_type": "tel", "label": "WhatsApp", "required": true, "placeholder": "(DDD) 99999-8888" },
+                  { "field_type": "select", "label": "Assunto", "required": true, "field_options": "Vistos & Cidadania|Planejamento Tributário|Direito de Imigração|Contratos|Outro" },
+                  { "field_type": "textarea", "label": "Conte um pouco sobre seu caso", "required": false, "placeholder": "Descreva sua situação..." }
+                ],
+                "submit_actions": ["email"],
+                "submit_button_text": "Quero Minha Análise Gratuita",
+                "button_background_color": "#1a3a5c",
+                "button_text_color": "#ffffff",
+                "messages_success": "Recebemos sua mensagem! Entraremos em contato em até 24h."
+              } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lp-prova-social",
+        "elType": "section",
+        "settings": { "background_background": "classic", "background_color": "#f4f7fa", "padding": { "unit": "px", "top": 60, "bottom": 60 } },
+        "elements": [
+          {
+            "id": "lp-prova-col",
+            "elType": "column",
+            "settings": { "_column_size": 100 },
+            "elements": [
+              { "id": "lp-prova-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "O que nossos clientes dizem", "align": "center", "text_color": "#1a3a5c" } },
+              { "id": "lp-prova-dep1", "elType": "widget", "widgetType": "testimonial", "settings": { "testimonial_content": "Graças à equipe consegui meu green card em 8 meses. Atendimento impecável do começo ao fim.", "testimonial_name": "Carlos M. - EUA", "testimonial_image": { "url": "https://i.pravatar.cc/100?img=11" }, "testimonial_alignment": "center" } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

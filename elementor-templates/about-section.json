@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Seção Sobre - Home",
+    "type": "section",
+    "content": [
+      {
+        "id": "sobre-section",
+        "elType": "section",
+        "settings": { "padding": { "unit": "px", "top": 80, "bottom": 80 } },
+        "elements": [
+          {
+            "id": "sobre-col-texto",
+            "elType": "column",
+            "settings": { "_column_size": 50, "_inline_size": 50 },
+            "elements": [
+              { "id": "sobre-title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Sobre Nós", "text_color": "#1a3a5c" } },
+              { "id": "sobre-texto", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p>Com mais de 15 anos de atuação, nosso escritório é referência em direito internacional e mobilidade global.</p><p>Atendemos brasileiros em mais de 20 países, com foco em regularização migratória, planejamento patrimonial e consultoria tributária internacional.</p>" } },
+              { "id": "sobre-lista", "elType": "widget", "widgetType": "icon-list", "settings": {
+                "icon_list": [
+                  { "text": "Atendimento em 4 idiomas", "icon": "fa fa-check" },
+                  { "text": "Presença em 20+ países", "icon": "fa fa-check" },
+                  { "text": "Mais de 2.000 clientes atendidos", "icon": "fa fa-check" }
+                ],
+                "icon_color": "#1a3a5c"
+              } }
+            ]
+          },
+          {
+            "id": "sobre-col-imagem",
+            "elType": "column",
+            "settings": { "_column_size": 50, "_inline_size": 50 },
+            "elements": [
+              { "id": "sobre-img", "elType": "widget", "widgetType": "image", "settings": { "image": { "url": "https://images.unsplash.com/photo-1577962917302-fd874c93931a?w=600&q=80" }, "border_radius": { "unit": "px", "top": 8, "right": 8, "bottom": 8, "left": 8 } } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
